@@ -1,0 +1,12 @@
+name: Hello User Workflow
+
+on:
+  workflow_dispatch: # Allows manual triggering of the workflow
+
+jobs:
+  greet_user:
+    runs-on: ubuntu-latest # Specifies the runner environment
+
+    steps:
+      - name: Print Hello User
+        run: echo "Hello User!" # Executes a shell command to print the message
